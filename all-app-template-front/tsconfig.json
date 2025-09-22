@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "jsx": "preserve",
+    "jsxImportSource": "solid-js",
+    "types": ["vite/client"],
+    "noEmit": true,
+    "isolatedModules": true,
+    "paths": {
+      "@assets/*": ["./src/domain/assets/*"],
+      "@components/*": ["./src/domain/components/*"],
+      "@pages/*": ["./src/domain/pages/*"],
+      "@ports/*": ["./src/domain/ports/*"],
+      "@store/*": ["./src/domain/store/*"],
+      "@utils/*": ["./src/domain/utils/*"],
+      "@infra/*": ["./src/infrastructure/*"],
+      "@config/*": ["./src/config/*"],
+      "@envConfig": ["./src/config/env/env"]
+    }
+  }
+}

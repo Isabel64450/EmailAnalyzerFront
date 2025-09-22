@@ -1,0 +1,28 @@
+{
+  "name": "vite-template-solid",
+  "version": "0.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.10.7",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0",
+    "vite-plugin-solid": "^2.11.0",
+    "vite-tsconfig-paths": "^5.1.4"
+  },
+  "dependencies": {
+    "@material-tailwind/react": "^2.1.10",
+    "@solidjs/router": "^0.15.3",
+    "@tailwindcss/vite": "^4.0.0",
+    "path": "^0.12.7",
+    "solid-js": "^1.9.3",
+    "tailwindcss": "^4.0.0"
+  }
+}
